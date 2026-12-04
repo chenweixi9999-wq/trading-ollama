@@ -1,325 +1,325 @@
 # Polymarket 宏观事件预期上下文
-> 生成时间：2026-12-03T05:55:35.322745+00:00
+> 生成时间：2026-12-04T06:36:09.034755+00:00
 > **Polymarket 是市场交易预期，不是事实，不构成股价信号。**
 
 共 80 个活跃市场。
 
 1. **Will the U.S. invade Iran before 2027?**
-   - Yes 隐含概率：0.034 | 成交量：82,310,640 | 流动性：276,388
+   - Yes 隐含概率：0.032 | 成交量：82,489,369 | 流动性：222,704
    - 截止：2027-01-01 | 分类：N/A
 
-2. **Will Jesus Christ return before 2027?**
-   - Yes 隐含概率：0.005 | 成交量：70,203,001 | 流动性：1,069,092
+2. **Will China invade Taiwan by end of 2026?**
+   - Yes 隐含概率：0.015 | 成交量：48,096,623 | 流动性：203,192
    - 截止：2027-01-01 | 分类：N/A
 
-3. **Will the US confirm that aliens exist before 2027?**
-   - Yes 隐含概率：0.013 | 成交量：48,302,069 | 流动性：1,569,406
-   - 截止：2027-01-01 | 分类：N/A
-
-4. **Will China invade Taiwan by end of 2026?**
-   - Yes 隐含概率：0.009 | 成交量：47,896,870 | 流动性：195,758
-   - 截止：2027-01-01 | 分类：N/A
-
-5. **Will Benjamin Netanyahu be the next Prime Minister of Israel?**
-   - Yes 隐含概率：0.204 | 成交量：38,057,592 | 流动性：185,079
+3. **Will Benjamin Netanyahu be the next Prime Minister of Israel?**
+   - Yes 隐含概率：0.107 | 成交量：38,441,584 | 流动性：145,329
    - 截止：2026-10-28 | 分类：N/A
 
-6. **Putin out as President of Russia by December 31, 2026?**
-   - Yes 隐含概率：0.013 | 成交量：29,171,383 | 流动性：237,769
+4. **Will the Iranian regime fall before 2027?**
+   - Yes 隐含概率：0.018 | 成交量：31,303,276 | 流动性：376,129
    - 截止：2027-01-01 | 分类：N/A
 
-7. **Will there be no change in Fed interest rates after the December 2026 meeting?**
-   - Yes 隐含概率：0.011 | 成交量：22,658,758 | 流动性：1,562,091
+5. **Will there be no change in Fed interest rates after the December 2026 meeting?**
+   - Yes 隐含概率：0.013 | 成交量：24,124,107 | 流动性：898,904
    - 截止：2026-12-09 | 分类：N/A
 
-8. **Will the Fed increase interest rates by 25 bps after the December 2026 meeting?**
-   - Yes 隐含概率：0.954 | 成交量：19,149,747 | 流动性：806,933
+6. **Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?**
+   - Yes 隐含概率：0.001 | 成交量：19,990,816 | 流动性：578,939
    - 截止：2026-12-09 | 分类：N/A
 
-9. **Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?**
-   - Yes 隐含概率：0.001 | 成交量：18,435,135 | 流动性：1,297,286
+7. **Will the Fed increase interest rates by 25 bps after the December 2026 meeting?**
+   - Yes 隐含概率：0.947 | 成交量：19,814,984 | 流动性：585,751
    - 截止：2026-12-09 | 分类：N/A
 
-10. **Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?**
-   - Yes 隐含概率：0.036 | 成交量：17,048,467 | 流动性：407,254
+8. **Xi Jinping out before 2027?**
+   - Yes 隐含概率：0.013 | 成交量：17,976,731 | 流动性：315,011
+   - 截止：2027-01-01 | 分类：N/A
+
+9. **Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?**
+   - Yes 隐含概率：0.043 | 成交量：17,900,644 | 流动性：387,942
+   - 截止：2026-12-09 | 分类：N/A
+
+10. **Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?**
+   - Yes 隐含概率：0.001 | 成交量：13,792,487 | 流动性：826,901
    - 截止：2026-12-09 | 分类：N/A
 
 11. **Will Gadi Eizenkot be the next Prime Minister of Israel?**
-   - Yes 隐含概率：0.782 | 成交量：12,879,908 | 流动性：63,268
+   - Yes 隐含概率：0.875 | 成交量：13,274,762 | 流动性：71,172
    - 截止：2026-10-28 | 分类：N/A
 
-12. **Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?**
-   - Yes 隐含概率：0.001 | 成交量：12,837,275 | 流动性：1,017,468
-   - 截止：2026-12-09 | 分类：N/A
-
-13. **Will Bitcoin dip to $55,000 by December 31, 2026?**
-   - Yes 隐含概率：0.745 | 成交量：10,412,762 | 流动性：87,480
+12. **Will Bitcoin dip to $45,000 by December 31, 2026?**
+   - Yes 隐含概率：0.401 | 成交量：12,956,086 | 流动性：129,876
    - 截止：2027-01-01 | 分类：N/A
 
-14. **Will David Lisnard win the 2027 French presidential election?**
-   - Yes 隐含概率：0.268 | 成交量：9,984,117 | 流动性：424,475
-   - 截止：2027-04-19 | 分类：N/A
-
-15. **Will Pete Hegseth win the 2028 Republican presidential nomination?**
-   - Yes 隐含概率：0.002 | 成交量：9,784,566 | 流动性：1,599,187
+13. **Will Josh Shapiro win the 2028 Democratic presidential nomination?**
+   - Yes 隐含概率：0.059 | 成交量：11,788,697 | 流动性：723,845
    - 截止：2028-11-08 | 分类：N/A
 
-16. **Will Bitcoin dip to $50,000 by December 31, 2026?**
-   - Yes 隐含概率：0.406 | 成交量：9,460,308 | 流动性：117,953
+14. **Will Bitcoin dip to $50,000 by December 31, 2026?**
+   - Yes 隐含概率：0.786 | 成交量：10,531,600 | 流动性：93,794
    - 截止：2027-01-01 | 分类：N/A
 
-17. **Will Marine Le Pen win the 2027 French presidential election?**
-   - Yes 隐含概率：0.477 | 成交量：6,938,943 | 流动性：614,134
+15. **Will David Lisnard win the 2027 French presidential election?**
+   - Yes 隐含概率：0.269 | 成交量：10,128,179 | 流动性：409,207
    - 截止：2027-04-19 | 分类：N/A
 
-18. **Will Naftali Bennett be the next Prime Minister of Israel?**
-   - Yes 隐含概率：0.015 | 成交量：6,602,956 | 流动性：132,508
+16. **Will Satoshi move any Bitcoin in 2026?**
+   - Yes 隐含概率：0.033 | 成交量：7,142,312 | 流动性：162,420
+   - 截止：2027-01-01 | 分类：N/A
+
+17. **Will Naftali Bennett be the next Prime Minister of Israel?**
+   - Yes 隐含概率：0.004 | 成交量：6,745,180 | 流动性：158,686
    - 截止：2026-10-28 | 分类：N/A
 
-19. **Will Satoshi move any Bitcoin in 2026?**
-   - Yes 隐含概率：0.019 | 成交量：6,409,060 | 流动性：67,046
-   - 截止：2027-01-01 | 分类：N/A
-
-20. **Will Avigdor Lieberman be the next Prime Minister of Israel?**
-   - Yes 隐含概率：0.003 | 成交量：6,399,649 | 流动性：204,209
+18. **Will Avigdor Lieberman be the next Prime Minister of Israel?**
+   - Yes 隐含概率：0.003 | 成交量：6,470,181 | 流动性：226,451
    - 截止：2026-10-28 | 分类：N/A
 
-21. **Will Bitcoin reach $100,000 by December 31, 2026?**
-   - Yes 隐含概率：0.013 | 成交量：4,963,084 | 流动性：130,260
+19. **Will Bitcoin reach $250,000 by December 31, 2026?**
+   - Yes 隐含概率：0.002 | 成交量：5,862,284 | 流动性：270,208
    - 截止：2027-01-01 | 分类：N/A
 
-22. **Will Gabriel Attal win the 2027 French presidential election?**
-   - Yes 隐含概率：0.003 | 成交量：4,763,999 | 流动性：571,399
+20. **Will Jean-Luc Mélenchon win the 2027 French presidential election?**
+   - Yes 隐含概率：0.145 | 成交量：4,846,988 | 流动性：739,140
    - 截止：2027-04-19 | 分类：N/A
 
-23. **Will Jean-Luc Mélenchon win the 2027 French presidential election?**
-   - Yes 隐含概率：0.145 | 成交量：4,693,066 | 流动性：910,994
-   - 截止：2027-04-19 | 分类：N/A
-
-24. **Will Édouard Philippe win the 2027 French presidential election?**
-   - Yes 隐含概率：0.019 | 成交量：4,436,870 | 流动性：302,647
-   - 截止：2027-04-19 | 分类：N/A
-
-25. **Israel x Iran ceasefire continues through December 31?**
-   - Yes 隐含概率：0.785 | 成交量：4,429,275 | 流动性：104,958
-   - 截止：2026-12-31 | 分类：N/A
-
-26. **Will Bitcoin dip to $35,000 by December 31, 2026?**
-   - Yes 隐含概率：0.050 | 成交量：4,351,766 | 流动性：124,174
-   - 截止：2027-01-01 | 分类：N/A
-
-27. **Will Christine Lagarde win the 2027 French presidential election?**
-   - Yes 隐含概率：0.007 | 成交量：4,276,875 | 流动性：249,378
-   - 截止：2027-04-19 | 分类：N/A
-
-28. **Will Bitcoin dip to $40,000 by December 31, 2026?**
-   - Yes 隐含概率：0.095 | 成交量：3,937,666 | 流动性：105,086
-   - 截止：2027-01-01 | 分类：N/A
-
-29. **Pete Hegseth out as Secretary of Defense by December 31?**
-   - Yes 隐含概率：0.175 | 成交量：3,546,552 | 流动性：39,966
-   - 截止：2027-01-01 | 分类：N/A
-
-30. **Will Crude Oil reach a new all-time high by December 31?**
-   - Yes 隐含概率：0.018 | 成交量：3,463,381 | 流动性：114,329
-   - 截止：2027-01-01 | 分类：N/A
-
-31. **Will Amir Ohana be the next Prime Minister of Israel?**
-   - Yes 隐含概率：0.002 | 成交量：3,428,342 | 流动性：226,882
-   - 截止：2026-10-28 | 分类：N/A
-
-32. **Another Fed rate hike in 2026?**
-   - Yes 隐含概率：0.986 | 成交量：2,905,571 | 流动性：230,987
-   - 截止：2026-12-10 | 分类：N/A
-
-33. **Will Avengers: Doomsday be the top grossing movie of 2026?**
-   - Yes 隐含概率：0.198 | 成交量：2,590,045 | 流动性：165,126
-   - 截止：2027-01-08 | 分类：N/A
-
-34. **Will Bournemouth win the 2026-27 English Premier League (EPL) Championship?**
-   - Yes 隐含概率：0.004 | 成交量：2,352,157 | 流动性：849,787
-   - 截止：2027-05-30 | 分类：N/A
-
-35. **Timberwolves vs. Clippers**
-   - Yes 隐含概率：0.515 | 成交量：2,333,282 | 流动性：67,475
-   - 截止：2026-12-03 | 分类：N/A
-
-36. **Russia x Ukraine ceasefire by December 31, 2026?**
-   - Yes 隐含概率：0.028 | 成交量：2,225,683 | 流动性：105,730
-   - 截止：2027-01-01 | 分类：N/A
-
-37. **Israel x Iran ceasefire continues through December 15?**
-   - Yes 隐含概率：0.875 | 成交量：2,075,705 | 流动性：95,624
-   - 截止：2026-12-16 | 分类：N/A
-
-38. **Will Bitcoin dip to $25,000 by December 31, 2026?**
-   - Yes 隐含概率：0.013 | 成交量：1,802,478 | 流动性：138,486
-   - 截止：2027-01-01 | 分类：N/A
-
-39. **Will the Fed increase interest rates by 25 bps after the January 2027 meeting?**
-   - Yes 隐含概率：0.615 | 成交量：1,740,194 | 流动性：217,088
-   - 截止：2027-01-28 | 分类：N/A
-
-40. **Will Spider-Man: Brand New Day be the top grossing movie of 2026?**
-   - Yes 隐含概率：0.795 | 成交量：1,493,314 | 流动性：89,396
-   - 截止：2027-01-08 | 分类：N/A
-
-41. **Jensen Huang announced resignation or removal again by December 31, 2026?**
-   - Yes 隐含概率：0.046 | 成交量：1,474,003 | 流动性：159,168
-   - 截止：2027-01-01 | 分类：N/A
-
-42. **US x Iran Effective Ceasefire by November 22?**
-   - Yes 隐含概率：0.107 | 成交量：1,222,885 | 流动性：30,229
-   - 截止：2026-11-22 | 分类：N/A
-
-43. **Counter-Strike: Spirit vs Nemiga (BO3) - PGL Major Singapore Stage 3**
-   - Yes 隐含概率：0.965 | 成交量：1,111,785 | 流动性：303,729
-   - 截止：2026-12-03 | 分类：N/A
-
-44. **Counter-Strike: MOUZ vs 100 Thieves (BO3) - PGL Major Singapore Stage 3**
-   - Yes 隐含概率：0.695 | 成交量：963,451 | 流动性：442,091
-   - 截止：2026-12-03 | 分类：N/A
-
-45. **US x Iran Effective Ceasefire by November 30?**
-   - Yes 隐含概率：0.487 | 成交量：772,726 | 流动性：21,656
+21. **Will Pedro Sánchez be the next Prime Minister of Spain?**
+   - Yes 隐含概率：0.004 | 成交量：4,777,790 | 流动性：204,837
    - 截止：2026-11-30 | 分类：N/A
 
-46. **Will Crude Oil reach a new all-time high by March 31, 2027?**
-   - Yes 隐含概率：0.105 | 成交量：731,864 | 流动性：114,087
-   - 截止：2027-04-01 | 分类：N/A
+22. **Will Bitcoin dip to $35,000 by December 31, 2026?**
+   - Yes 隐含概率：0.103 | 成交量：4,686,462 | 流动性：139,839
+   - 截止：2027-01-01 | 分类：N/A
 
-47. **Will Emmanuel Macron win the 2027 French presidential election?**
-   - Yes 隐含概率：0.003 | 成交量：694,289 | 流动性：153,720
+23. **Will François Hollande win the 2027 French presidential election?**
+   - Yes 隐含概率：0.048 | 成交量：4,685,027 | 流动性：324,563
    - 截止：2027-04-19 | 分类：N/A
 
-48. **Will Donald Trump be TIME Person of the Year 2026?**
-   - Yes 隐含概率：0.080 | 成交量：693,050 | 流动性：99,590
-   - 截止：2026-12-31 | 分类：N/A
+24. **Will Jordan Bardella win the 2027 French presidential election?**
+   - Yes 隐含概率：0.011 | 成交量：4,464,723 | 流动性：272,984
+   - 截止：2027-04-19 | 分类：N/A
 
-49. **Will Benjamin Netanyahu be TIME Person of the Year 2026?**
-   - Yes 隐含概率：0.072 | 成交量：668,727 | 流动性：85,093
+25. **Will Bitcoin dip to $40,000 by December 31, 2026?**
+   - Yes 隐含概率：0.222 | 成交量：4,463,201 | 流动性：106,532
+   - 截止：2027-01-01 | 分类：N/A
+
+26. **Will Bitcoin reach $90,000 by December 31, 2026?**
+   - Yes 隐含概率：0.016 | 成交量：4,316,862 | 流动性：148,232
+   - 截止：2027-01-01 | 分类：N/A
+
+27. **Pete Hegseth out as Secretary of Defense by December 31?**
+   - Yes 隐含概率：0.115 | 成交量：3,676,974 | 流动性：53,862
+   - 截止：2027-01-01 | 分类：N/A
+
+28. **Will Sébastien Lecornu win the 2027 French presidential election?**
+   - Yes 隐含概率：0.002 | 成交量：3,223,416 | 流动性：345,656
+   - 截止：2027-04-19 | 分类：N/A
+
+29. **Another Fed rate hike in 2026?**
+   - Yes 隐含概率：0.988 | 成交量：3,043,852 | 流动性：209,701
+   - 截止：2026-12-10 | 分类：N/A
+
+30. **Will Delcy Rodríguez be the leader of Venezuela end of 2026?**
+   - Yes 隐含概率：0.065 | 成交量：2,990,524 | 流动性：146,436
+   - 截止：2027-01-01 | 分类：N/A
+
+31. **Will Ethereum dip to $1,000 by December 31, 2026?**
+   - Yes 隐含概率：0.121 | 成交量：2,792,278 | 流动性：78,425
+   - 截止：2027-01-01 | 分类：N/A
+
+32. **Will Bournemouth win the 2026-27 English Premier League (EPL) Championship?**
+   - Yes 隐含概率：0.004 | 成交量：2,464,363 | 流动性：568,859
+   - 截止：2027-05-30 | 分类：N/A
+
+33. **Will Anthropic's valuation hit (HIGH) $1.75T by December 31?**
+   - Yes 隐含概率：0.565 | 成交量：1,997,105 | 流动性：11,869
+   - 截止：2027-01-05 | 分类：N/A
+
+34. **Will Bitcoin dip to $25,000 by December 31, 2026?**
+   - Yes 隐含概率：0.036 | 成交量：1,908,774 | 流动性：91,190
+   - 截止：2027-01-01 | 分类：N/A
+
+35. **Jensen Huang announced resignation or removal again by December 31, 2026?**
+   - Yes 隐含概率：0.133 | 成交量：1,803,561 | 流动性：85,093
+   - 截止：2027-01-01 | 分类：N/A
+
+36. **Will Real Madrid win the 2026-27 UEFA Champions League Championship?**
+   - Yes 隐含概率：0.165 | 成交量：1,580,578 | 流动性：241,831
+   - 截止：2027-05-30 | 分类：N/A
+
+37. **Will Memphis Grizzlies win the 2027 NBA Finals?**
+   - Yes 隐含概率：0.005 | 成交量：1,577,521 | 流动性：609,243
    - 截止：2027-07-01 | 分类：N/A
 
-50. **US x Iran Effective Ceasefire by December 31?**
-   - Yes 隐含概率：0.818 | 成交量：658,705 | 流动性：83,674
-   - 截止：2026-12-31 | 分类：N/A
-
-51. **Will the average Ornn H100 rental price in December 2026 be above $3.10?**
-   - Yes 隐含概率：0.365 | 成交量：591,987 | 流动性：27,614
+38. **Iran full airspace closure by December 31?**
+   - Yes 隐含概率：0.060 | 成交量：1,520,154 | 流动性：74,554
    - 截止：2027-01-01 | 分类：N/A
 
-52. **Will James Talarico be TIME Person of the Year 2026?**
-   - Yes 隐含概率：0.231 | 成交量：528,875 | 流动性：118,943
-   - 截止：2026-12-31 | 分类：N/A
-
-53. **Counter-Strike: Spirit vs Nemiga - Map 2 Winner**
-   - Yes 隐含概率：0.910 | 成交量：476,288 | 流动性：247,385
-   - 截止：2026-12-03 | 分类：N/A
-
-54. **Will the average Ornn H100 rental price in December 2026 be above $3.00?**
-   - Yes 隐含概率：0.485 | 成交量：431,542 | 流动性：39,073
+39. **Will Bitcoin dip to $30,000 by December 31, 2026?**
+   - Yes 隐含概率：0.060 | 成交量：1,457,887 | 流动性：106,296
    - 截止：2027-01-01 | 分类：N/A
 
-55. **Counter-Strike: MOUZ vs 100 Thieves - Map 2 Winner**
-   - Yes 隐含概率：0.001 | 成交量：382,823 | 流动性：1,127,897
-   - 截止：2026-12-03 | 分类：N/A
+40. **Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3**
+   - Yes 隐含概率：0.565 | 成交量：1,434,882 | 流动性：565,717
+   - 截止：2026-12-04 | 分类：N/A
 
-56. **Map Handicap: MOUZ (-1.5) vs 100 Thieves (+1.5)**
-   - Yes 隐含概率：0.001 | 成交量：339,587 | 流动性：632,076
-   - 截止：2026-12-03 | 分类：N/A
+41. **US x Iran Effective Ceasefire by November 22?**
+   - Yes 隐含概率：0.134 | 成交量：1,370,646 | 流动性：26,870
+   - 截止：2026-11-22 | 分类：N/A
 
-57. **Will the average Ornn B200 rental price in January 2027 be above $9.00?**
-   - Yes 隐含概率：0.505 | 成交量：331,722 | 流动性：37,244
-   - 截止：2027-02-01 | 分类：N/A
-
-58. **Counter-Strike: FUT Esports vs G2 (BO3) - PGL Major Singapore Stage 3**
-   - Yes 隐含概率：0.595 | 成交量：318,200 | 流动性：1,150,612
-   - 截止：2026-12-03 | 分类：N/A
-
-59. **Will the average Ornn H100 rental price in December 2026 be above $2.90?**
-   - Yes 隐含概率：0.635 | 成交量：315,863 | 流动性：47,358
+42. **Will Ethereum dip to $1,250 by December 31, 2026?**
+   - Yes 隐含概率：0.355 | 成交量：1,324,646 | 流动性：90,489
    - 截止：2027-01-01 | 分类：N/A
 
-60. **Will the average Ornn H100 rental price in December 2026 be above $3.20?**
-   - Yes 隐含概率：0.275 | 成交量：274,313 | 流动性：43,096
+43. **Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3**
+   - Yes 隐含概率：0.405 | 成交量：1,120,328 | 流动性：75,191
+   - 截止：2026-12-04 | 分类：N/A
+
+44. **Will Benjamin Netanyahu be TIME Person of the Year 2026?**
+   - Yes 隐含概率：0.060 | 成交量：847,940 | 流动性：71,145
+   - 截止：2027-07-01 | 分类：N/A
+
+45. **Counter-Strike: G2 vs Legacy - Map 2 Winner**
+   - Yes 隐含概率：1.000 | 成交量：783,253 | 流动性：1,302,881
+   - 截止：2026-12-04 | 分类：N/A
+
+46. **Will Emmanuel Macron win the 2027 French presidential election?**
+   - Yes 隐含概率：0.004 | 成交量：778,780 | 流动性：237,458
+   - 截止：2027-04-19 | 分类：N/A
+
+47. **Will Javokhir Sindarov win the 2026 World Chess Championship?**
+   - Yes 隐含概率：0.969 | 成交量：768,662 | 流动性：5,455
    - 截止：2027-01-01 | 分类：N/A
 
-61. **Spread: Timberwolves (-5.5)**
-   - Yes 隐含概率：0.101 | 成交量：253,667 | 流动性：30,842
-   - 截止：2026-12-03 | 分类：N/A
-
-62. **Will the RSA-2048 challenge number be factored by December 31, 2026?**
-   - Yes 隐含概率：0.019 | 成交量：250,339 | 流动性：46,172
-   - 截止：2027-01-01 | 分类：N/A
-
-63. **Will the RSA-2048 challenge number be factored by December 31, 2027?**
-   - Yes 隐含概率：0.145 | 成交量：226,750 | 流动性：176,422
-   - 截止：2028-01-01 | 分类：N/A
-
-64. **Will the RSA-2048 challenge number be factored by March 31, 2027?**
-   - Yes 隐含概率：0.057 | 成交量：210,983 | 流动性：66,453
+48. **Jensen Huang announced resignation or removal again by March 31, 2027?**
+   - Yes 隐含概率：0.265 | 成交量：738,640 | 流动性：112,083
    - 截止：2027-04-01 | 分类：N/A
 
-65. **Timberwolves vs. Clippers: O/U 236.5**
-   - Yes 隐含概率：0.985 | 成交量：201,881 | 流动性：34,656
-   - 截止：2026-12-03 | 分类：N/A
-
-66. **Next Israeli government formed by December 6, 2026?**
-   - Yes 隐含概率：0.075 | 成交量：201,281 | 流动性：41,459
-   - 截止：2026-12-07 | 分类：N/A
-
-67. **Counter-Strike: BetBoom Team vs Legacy (BO3) - PGL Major Singapore Stage 3**
-   - Yes 隐含概率：0.605 | 成交量：183,777 | 流动性：1,221,965
-   - 截止：2026-12-03 | 分类：N/A
-
-68. **Will 7 or more Jensen Huang affairs be reported by December 31?**
-   - Yes 隐含概率：0.066 | 成交量：182,955 | 流动性：18,549
+49. **Howard Lutnick out as Secretary of Commerce by December 31?**
+   - Yes 隐含概率：0.140 | 成交量：688,128 | 流动性：25,115
    - 截止：2027-01-01 | 分类：N/A
 
-69. **Timberwolves vs. Clippers: O/U 220.5**
-   - Yes 隐含概率：1.000 | 成交量：182,943 | 流动性：60,759
-   - 截止：2026-12-03 | 分类：N/A
+50. **Jensen Huang announced resignation or removal again by December 31, 2027?**
+   - Yes 隐含概率：0.415 | 成交量：573,162 | 流动性：59,607
+   - 截止：2028-01-01 | 分类：N/A
 
-70. **Will Omonia finish first in UEL league phase?**
-   - Yes 隐含概率：0.004 | 成交量：169,655 | 流动性：2,110
-   - 截止：2027-02-28 | 分类：N/A
+51. **Counter-Strike: G2 vs Legacy - Map 1 Winner**
+   - Yes 隐含概率：0.001 | 成交量：529,524 | 流动性：965,806
+   - 截止：2026-12-04 | 分类：N/A
 
-71. **Will TIME’s 2026 Person of the Year fall under Iran / Middle East?**
-   - Yes 隐含概率：0.167 | 成交量：165,514 | 流动性：67,276
-   - 截止：2027-02-01 | 分类：N/A
+52. **Will the average Ornn B300 rental price in December 2026 be above $12.00?**
+   - Yes 隐含概率：0.175 | 成交量：519,692 | 流动性：61,661
+   - 截止：2027-01-01 | 分类：N/A
 
-72. **UFC Fight Night: Israel Adesanya vs. Shara Magomedov (Middleweight, Main Card)**
-   - Yes 隐含概率：0.505 | 成交量：158,842 | 流动性：122,926
+53. **Counter-Strike: MOUZ vs Nemiga - Map 2 Winner**
+   - Yes 隐含概率：0.001 | 成交量：494,096 | 流动性：1,027,037
+   - 截止：2026-12-04 | 分类：N/A
+
+54. **Counter-Strike: MOUZ vs Nemiga - Map 1 Winner**
+   - Yes 隐含概率：1.000 | 成交量：488,419 | 流动性：913,475
+   - 截止：2026-12-04 | 分类：N/A
+
+55. **Will the average Ornn B200 rental price in December 2026 be above $9.20?**
+   - Yes 隐含概率：0.305 | 成交量：464,966 | 流动性：29,050
+   - 截止：2027-01-01 | 分类：N/A
+
+56. **Will the average Ornn H200 rental price in December 2026 be above $6.25?**
+   - Yes 隐含概率：0.625 | 成交量：448,676 | 流动性：13,215
+   - 截止：2027-01-01 | 分类：N/A
+
+57. **Will Kansas City Chiefs win the 2027 NFL AFC Championship?**
+   - Yes 隐含概率：0.175 | 成交量：366,517 | 流动性：59,372
+   - 截止：2027-04-01 | 分类：N/A
+
+58. **Map Handicap: MOUZ (-1.5) vs Nemiga (+1.5)**
+   - Yes 隐含概率：0.001 | 成交量：360,400 | 流动性：633,199
+   - 截止：2026-12-04 | 分类：N/A
+
+59. **Will the RSA-2048 challenge number be factored by December 31, 2026?**
+   - Yes 隐含概率：0.024 | 成交量：350,893 | 流动性：183,058
+   - 截止：2027-01-01 | 分类：N/A
+
+60. **UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)**
+   - Yes 隐含概率：0.415 | 成交量：335,849 | 流动性：123,917
    - 截止：2026-12-06 | 分类：N/A
 
-73. **Map Handicap: TS (-1.5) vs Nemiga (+1.5)**
-   - Yes 隐含概率：0.910 | 成交量：145,761 | 流动性：20,877
-   - 截止：2026-12-03 | 分类：N/A
+61. **Will Jensen Huang be arrested by December 31, 2026?**
+   - Yes 隐含概率：0.053 | 成交量：321,054 | 流动性：29,787
+   - 截止：2027-01-01 | 分类：N/A
 
-74. **Washington Huskies vs. USC Trojans**
-   - Yes 隐含概率：0.001 | 成交量：134,990 | 流动性：176,300
-   - 截止：2026-12-03 | 分类：N/A
-
-75. **Spread: Timberwolves (-4.5)**
-   - Yes 隐含概率：0.150 | 成交量：132,124 | 流动性：25,846
-   - 截止：2026-12-03 | 分类：N/A
-
-76. **Timberwolves vs. Clippers: O/U 218.5**
-   - Yes 隐含概率：1.000 | 成交量：129,970 | 流动性：160,600
-   - 截止：2026-12-03 | 分类：N/A
-
-77. **Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3**
-   - Yes 隐含概率：0.555 | 成交量：127,288 | 流动性：406,209
-   - 截止：2026-12-03 | 分类：N/A
-
-78. **Will a GPU compute futures contract trade on a US exchange by June 30, 2027?**
-   - Yes 隐含概率：0.675 | 成交量：122,963 | 流动性：34,063
-   - 截止：2027-07-01 | 分类：N/A
-
-79. **Will the price of Bitcoin be above $50,000 on December 3?**
-   - Yes 隐含概率：0.995 | 成交量：118,151 | 流动性：63,845
-   - 截止：2026-12-03 | 分类：N/A
-
-80. **Israel x Iran ceasefire continues through December 6?**
-   - Yes 隐含概率：0.965 | 成交量：116,264 | 流动性：70,345
+62. **Will Bitcoin dip to $50,000 November 30-December 6?**
+   - Yes 隐含概率：0.586 | 成交量：315,825 | 流动性：50,739
    - 截止：2026-12-07 | 分类：N/A
+
+63. **Will Bitcoin dip to $48,000 November 30-December 6?**
+   - Yes 隐含概率：0.378 | 成交量：305,455 | 流动性：62,302
+   - 截止：2026-12-07 | 分类：N/A
+
+64. **Will the RSA-2048 challenge number be factored by March 31, 2027?**
+   - Yes 隐含概率：0.068 | 成交量：291,990 | 流动性：176,757
+   - 截止：2027-04-01 | 分类：N/A
+
+65. **Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stage 3**
+   - Yes 隐含概率：0.375 | 成交量：288,037 | 流动性：793,120
+   - 截止：2026-12-04 | 分类：N/A
+
+66. **Will Bitcoin dip to $50,000 in December?**
+   - Yes 隐含概率：0.785 | 成交量：268,716 | 流动性：60,663
+   - 截止：2027-01-01 | 分类：N/A
+
+67. **Next Israeli government formed by December 6, 2026?**
+   - Yes 隐含概率：0.011 | 成交量：262,067 | 流动性：61,638
+   - 截止：2026-12-07 | 分类：N/A
+
+68. **Next Israeli government formed by December 15, 2026?**
+   - Yes 隐含概率：0.730 | 成交量：261,600 | 流动性：30,592
+   - 截止：2026-12-16 | 分类：N/A
+
+69. **Counter-Strike: Natus Vincere vs Vitality (BO3) - PGL Major Singapore Stage 3**
+   - Yes 隐含概率：0.375 | 成交量：253,647 | 流动性：1,325,054
+   - 截止：2026-12-04 | 分类：N/A
+
+70. **Will Bitcoin dip to $46,000 November 30-December 6?**
+   - Yes 隐含概率：0.202 | 成交量：234,487 | 流动性：47,998
+   - 截止：2026-12-07 | 分类：N/A
+
+71. **Will Bitcoin reach $62,000 November 30-December 6?**
+   - Yes 隐含概率：0.040 | 成交量：224,406 | 流动性：68,617
+   - 截止：2026-12-07 | 分类：N/A
+
+72. **Will the average Ornn B200 rental price in March 2027 be above $9.50?**
+   - Yes 隐含概率：0.435 | 成交量：219,319 | 流动性：43,269
+   - 截止：2027-04-01 | 分类：N/A
+
+73. **Will the price of Bitcoin be above $50,000 on December 4?**
+   - Yes 隐含概率：0.811 | 成交量：216,506 | 流动性：43,790
+   - 截止：2026-12-04 | 分类：N/A
+
+74. **Will the price of Bitcoin be above $56,000 on December 4?**
+   - Yes 隐含概率：0.077 | 成交量：209,087 | 流动性：56,182
+   - 截止：2026-12-04 | 分类：N/A
+
+75. **Will the price of Bitcoin be above $54,000 on December 4?**
+   - Yes 隐含概率：0.241 | 成交量：201,705 | 流动性：43,665
+   - 截止：2026-12-04 | 分类：N/A
+
+76. **Will the average Ornn H100 rental price in February 2027 be above $3.00?**
+   - Yes 隐含概率：0.515 | 成交量：196,572 | 流动性：23,516
+   - 截止：2027-03-01 | 分类：N/A
+
+77. **Will Bitcoin reach $64,000 November 30-December 6?**
+   - Yes 隐含概率：0.019 | 成交量：181,308 | 流动性：73,722
+   - 截止：2026-12-07 | 分类：N/A
+
+78. **Will NEC finish first in UEL league phase?**
+   - Yes 隐含概率：0.003 | 成交量：170,531 | 流动性：3,224
+   - 截止：2027-02-28 | 分类：N/A
+
+79. **Spread: Toulouse FC (-2.5)**
+   - Yes 隐含概率：0.012 | 成交量：153,309 | 流动性：16,532
+   - 截止：2026-12-04 | 分类：N/A
+
+80. **Will Elon Musk post 320-339 tweets from November 27 to December 4, 2026?**
+   - Yes 隐含概率：0.081 | 成交量：150,014 | 流动性：20,278
+   - 截止：2026-12-04 | 分类：N/A
